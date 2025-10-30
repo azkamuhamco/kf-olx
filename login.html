@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">OLX Clone</div>
+      <nav>
+        <a href="index.php">Beranda</a>
+        <a href="register.html" class="btn">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="category-section">
+    <div class="container" style="max-width:520px">
+      <h2>Login</h2>
+      <form method="POST" action="login.php" style="display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #e2e8f0;padding:16px;border-radius:12px">
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="you@example.com" style="width:100%;padding:10px;border:1px solid #e2e8f0;border-radius:10px" />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" required placeholder="••••••••" style="width:100%;padding:10px;border:1px solid #e2e8f0;border-radius:10px" />
+        </label>
+        <button type="submit" style="padding:10px 12px;border-radius:10px;background:#1976d2;color:#fff;border:1px solid #1976d2;font-weight:700;cursor:pointer">Masuk</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container"><p>&copy; 2025 OLX Clone. All rights reserved.</p></div>
+  </footer>
+</body>
+</html>
